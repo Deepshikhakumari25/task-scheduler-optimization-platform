@@ -9,6 +9,9 @@ description = "DSA-driven, constraint-aware scheduling and resource optimization
 requires-python = ">=3.10"
 dependencies = [
     "pydantic>=2.0",
+    "ortools>=9.14",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
 ]
 
 [project.optional-dependencies]
