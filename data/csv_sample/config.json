@@ -1,0 +1,2 @@
+{"horizon": 5760, "time_unit": "minutes", "objective": "balanced",
+ "policy": {"allow_partial_schedule": true, "resource_selection": "least_loaded"}}

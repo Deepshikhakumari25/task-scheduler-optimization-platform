@@ -1,0 +1,53 @@
+{
+  "config": {
+    "horizon": 2880,
+    "time_unit": "minutes",
+    "objective": "balanced",
+    "priority_weights": {},
+    "policy": {"allow_partial_schedule": true, "resource_selection": "least_loaded"}
+  },
+  "tasks": [
+    {"task_id": "T1", "name": "API design", "duration": 60, "deadline": 700,
+     "priority": 3, "required_skills": ["backend"], "depends_on": [],
+     "release_time": 0, "cost": 10},
+    {"task_id": "T2", "name": "Backend implementation", "duration": 120,
+     "deadline": 1600, "priority": 2, "required_skills": ["backend"],
+     "depends_on": ["T1"], "release_time": 0, "cost": 20},
+    {"task_id": "T3", "name": "Frontend UI", "duration": 90, "deadline": 1400,
+     "priority": 2, "required_skills": ["frontend"], "depends_on": [],
+     "release_time": 0, "cost": 15},
+    {"task_id": "T4", "name": "Integration tests", "duration": 60,
+     "deadline": 2200, "priority": 1, "required_skills": ["testing"],
+     "depends_on": ["T2"], "release_time": 0, "cost": 8},
+    {"task_id": "T5", "name": "DB migration", "duration": 180, "deadline": 2500,
+     "priority": 1, "required_skills": ["db"], "depends_on": [],
+     "release_time": 0, "cost": 25},
+    {"task_id": "T6", "name": "Write docs", "duration": 30, "deadline": null,
+     "priority": 0, "required_skills": [], "depends_on": [],
+     "release_time": 0, "cost": 3},
+    {"task_id": "T7", "name": "Code review", "duration": 45, "deadline": 2100,
+     "priority": 2, "required_skills": ["backend"], "depends_on": ["T2", "T3"],
+     "release_time": 0, "cost": 6},
+    {"task_id": "T8", "name": "Late-arriving task", "duration": 470,
+     "deadline": 2800, "priority": 1, "required_skills": ["backend"],
+     "depends_on": [], "release_time": 2400, "cost": 12},
+    {"task_id": "T9", "name": "Depends on unscheduled", "duration": 30,
+     "deadline": 2850, "priority": 1, "required_skills": ["backend"],
+     "depends_on": ["T8"], "release_time": 0, "cost": 2}
+  ],
+  "resources": [
+    {"resource_id": "dev1", "name": "Dev One", "skills": ["python", "backend"],
+     "shift_start": 540, "shift_end": 1020, "max_hours_per_day": null,
+     "location": "office"},
+    {"resource_id": "dev2", "name": "Dev Two", "skills": ["python", "frontend"],
+     "shift_start": 540, "shift_end": 1020, "max_hours_per_day": null,
+     "location": "office"},
+    {"resource_id": "dev3", "name": "DBA", "skills": ["db", "backend"],
+     "shift_start": 540, "shift_end": 1020, "max_hours_per_day": 6,
+     "location": "office"},
+    {"resource_id": "qa1", "name": "QA Engineer", "skills": ["testing"],
+     "shift_start": 540, "shift_end": 900, "max_hours_per_day": null,
+     "location": "office",
+     "availability": [[1980, 2100]]}
+  ]
+}

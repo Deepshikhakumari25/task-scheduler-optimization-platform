@@ -1,0 +1,5 @@
+task_id,name,duration,deadline,priority,required_skills,depends_on,location,release_time,cost
+A1,Site survey,120,600,3,field-work,,north,0,10
+A2,Install unit,180,1400,2,field-work;electrical,A1,north,0,20
+A3,Maintenance visit,90,2000,1,electrical,,south,300,12
+A4,Follow-up call,30,,0,,,,0,2

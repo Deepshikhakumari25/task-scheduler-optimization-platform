@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node
+node_modules/
+web/dist/
+
+# Data / runtime artifacts
+scheduler_runs.db
+*.db-journal
+nul
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
